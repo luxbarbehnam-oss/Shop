@@ -1,7 +1,7 @@
 {
   "version": 1,
   "catVersion": 2,
-  "updatedAt": "2026-12-14T14:27:19.525Z",
+  "updatedAt": "2026-12-14T14:32:32.261Z",
   "products": [
     {
       "id": 1,
@@ -291,8 +291,10 @@
       "id": 34,
       "name": "پاستیل بستنی BEBETO ۸۰ گرم",
       "cat": "پاستیل و آبنبات",
+      "brand": "",
       "desc": "",
-      "image": "",
+      "image": "uploads/product-34-1797258749633.jpg",
+      "imgv": 1797258752261,
       "featured": false
     },
     {
