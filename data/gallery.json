@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T10:45:15.137Z",
+  "updatedAt": "2026-12-14T10:45:55.780Z",
   "products": [
     {
       "id": 1,
@@ -496,8 +496,9 @@
       "id": 60,
       "name": "شکلات ریتر اسپورت آلمان با طعم شیری و نعنا ۱۰۰ گرم",
       "cat": "شکلات",
+      "brand": "Ritter Sport",
       "desc": "",
-      "image": "",
+      "image": "uploads/product-60.jfif",
       "featured": false
     },
     {
