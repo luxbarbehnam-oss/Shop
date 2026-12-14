@@ -1,7 +1,7 @@
 {
   "version": 1,
   "catVersion": 2,
-  "updatedAt": "2026-12-14T12:54:05.841Z",
+  "updatedAt": "2026-12-14T12:55:56.115Z",
   "products": [
     {
       "id": 1,
@@ -1086,8 +1086,10 @@
       "id": 127,
       "name": "شکلات کادویی MERC آلمان ۴۰۰ گرم",
       "cat": "شکلات",
+      "brand": "MERC",
       "desc": "",
-      "image": "",
+      "image": "uploads/product-127-1797252953387.jpg",
+      "imgv": 1797252956115,
       "featured": false
     },
     {
