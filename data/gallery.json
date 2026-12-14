@@ -1,7 +1,7 @@
 {
   "version": 1,
   "catVersion": 2,
-  "updatedAt": "2026-12-14T14:04:48.068Z",
+  "updatedAt": "2026-12-14T14:05:25.650Z",
   "products": [
     {
       "id": 1,
@@ -1355,8 +1355,10 @@
       "id": 155,
       "name": "فریزدرایر توت‌فرنگی",
       "cat": "میوه خشک و فریزدرایر",
+      "brand": "",
       "desc": "",
-      "image": "",
+      "image": "uploads/product-155-1797257123179.jpg",
+      "imgv": 1797257125650,
       "featured": false
     },
     {
