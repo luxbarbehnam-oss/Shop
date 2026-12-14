@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T10:44:19.598Z",
+  "updatedAt": "2026-12-14T10:44:38.353Z",
   "products": [
     {
       "id": 1,
@@ -442,7 +442,7 @@
       "id": 54,
       "name": "شکلات ریتر اسپورت آلمان ۱۰۰ گرم با طعم شیری و مغز نوقا",
       "cat": "شکلات",
-      "brand": "",
+      "brand": "Ritter Sport",
       "desc": "",
       "image": "uploads/product-54.jpg",
       "featured": false
