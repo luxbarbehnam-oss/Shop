@@ -1,7 +1,7 @@
 {
   "version": 1,
   "catVersion": 2,
-  "updatedAt": "2026-12-14T12:51:05.725Z",
+  "updatedAt": "2026-12-14T12:52:01.509Z",
   "products": [
     {
       "id": 1,
@@ -706,8 +706,10 @@
       "id": 80,
       "name": "شکلات تخته‌ای آلبنی با طعم پرتقالی ۸۹ گرم",
       "cat": "شکلات",
+      "brand": "",
       "desc": "",
-      "image": "",
+      "image": "uploads/product-80-1797252719060.jpg",
+      "imgv": 1797252721509,
       "featured": false
     },
     {
