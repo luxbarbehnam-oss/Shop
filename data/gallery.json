@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T10:14:34.008Z",
+  "updatedAt": "2026-12-14T10:15:39.932Z",
   "products": [
     {
       "id": 1,
@@ -395,8 +395,9 @@
       "id": 49,
       "name": "شکلات تخته‌ای نستله ۷۰ گرم با طعم فندقی",
       "cat": "شکلات",
+      "brand": "",
       "desc": "",
-      "image": "",
+      "image": "uploads/product-49.jfif",
       "featured": false
     },
     {
