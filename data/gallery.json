@@ -1,7 +1,7 @@
 {
   "version": 1,
   "catVersion": 2,
-  "updatedAt": "2026-12-14T12:14:37.718Z",
+  "updatedAt": "2026-12-14T12:14:51.727Z",
   "products": [
     {
       "id": 1,
@@ -411,8 +411,8 @@
       "cat": "شکلات",
       "brand": "KitKat",
       "desc": "",
-      "image": "uploads/product-50-1797250475607.jpg",
-      "imgv": 1797250477718,
+      "image": "uploads/product-50-1797250489456.jpg",
+      "imgv": 1797250491727,
       "featured": false
     },
     {
