@@ -1,7 +1,7 @@
 {
   "version": 1,
   "catVersion": 2,
-  "updatedAt": "2026-12-14T12:36:16.024Z",
+  "updatedAt": "2026-12-14T12:39:40.989Z",
   "products": [
     {
       "id": 1,
@@ -666,8 +666,10 @@
       "id": 76,
       "name": "شکلات کیت‌کت چانکی با طعم BITTER",
       "cat": "شکلات",
+      "brand": "KitKat",
       "desc": "",
-      "image": "",
+      "image": "uploads/product-76-1797251978289.jpg",
+      "imgv": 1797251980989,
       "featured": false
     },
     {
