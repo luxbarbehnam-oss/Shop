@@ -1,7 +1,7 @@
 {
   "version": 1,
   "catVersion": 2,
-  "updatedAt": "2026-12-14T12:31:04.326Z",
+  "updatedAt": "2026-12-14T12:31:48.469Z",
   "products": [
     {
       "id": 1,
@@ -638,7 +638,8 @@
       "cat": "شکلات",
       "brand": "Kinder",
       "desc": "",
-      "image": "uploads/product-73.jfif",
+      "image": "uploads/product-73-1797251480669.jpg",
+      "imgv": 1797251508469,
       "featured": false
     },
     {
