@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T10:33:31.195Z",
+  "updatedAt": "2026-12-14T10:34:11.806Z",
   "products": [
     {
       "id": 1,
@@ -451,8 +451,9 @@
       "id": 55,
       "name": "شکلات ریتر اسپورت آلمان با طعم شیر کامل آلپی ۱۰۰ گرم",
       "cat": "شکلات",
+      "brand": "",
       "desc": "",
-      "image": "",
+      "image": "uploads/product-55.jpg",
       "featured": false
     },
     {
