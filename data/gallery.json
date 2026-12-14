@@ -1,7 +1,7 @@
 {
   "version": 1,
   "catVersion": 2,
-  "updatedAt": "2026-12-14T12:26:03.324Z",
+  "updatedAt": "2026-12-14T12:26:13.938Z",
   "products": [
     {
       "id": 1,
@@ -560,8 +560,8 @@
       "cat": "شکلات",
       "brand": "Lindt",
       "desc": "",
-      "image": "uploads/product-65-1797251161339.jpg",
-      "imgv": 1797251163324,
+      "image": "uploads/product-65-1797251172069.jpg",
+      "imgv": 1797251173938,
       "featured": false
     },
     {
