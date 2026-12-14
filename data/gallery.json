@@ -1,7 +1,7 @@
 {
   "version": 1,
   "catVersion": 2,
-  "updatedAt": "2026-12-14T13:08:53.782Z",
+  "updatedAt": "2026-12-14T13:09:13.598Z",
   "products": [
     {
       "id": 1,
@@ -57,8 +57,10 @@
       "id": 6,
       "name": "عسل بهارنارنج ۴۵۰ گرم",
       "cat": "عسل",
+      "brand": "Khatoon",
       "desc": "",
-      "image": "",
+      "image": "uploads/product-6-1797253751431.jpg",
+      "imgv": 1797253753598,
       "featured": true
     },
     {
