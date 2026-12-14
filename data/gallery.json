@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T10:39:35.405Z",
+  "updatedAt": "2026-12-14T10:40:43.559Z",
   "products": [
     {
       "id": 1,
@@ -487,8 +487,9 @@
       "id": 59,
       "name": "شکلات ریتر اسپورت آلمان با ۷۴ درصد کاکائو ۷۵ گرم",
       "cat": "شکلات",
+      "brand": "",
       "desc": "",
-      "image": "",
+      "image": "uploads/product-59.jfif",
       "featured": false
     },
     {
