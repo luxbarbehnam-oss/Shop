@@ -1,7 +1,7 @@
 {
   "version": 1,
   "catVersion": 2,
-  "updatedAt": "2026-12-14T14:21:23.834Z",
+  "updatedAt": "2026-12-14T14:27:19.525Z",
   "products": [
     {
       "id": 1,
@@ -905,8 +905,10 @@
       "id": 99,
       "name": "لوکوم سلطان پاشا",
       "cat": "لوکوم و شیرینی سنتی",
+      "brand": "",
       "desc": "",
-      "image": "",
+      "image": "uploads/product-99-1797258436553.jpg",
+      "imgv": 1797258439525,
       "featured": false
     },
     {
