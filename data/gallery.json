@@ -1,7 +1,7 @@
 {
   "version": 1,
   "catVersion": 2,
-  "updatedAt": "2026-12-14T14:48:16.129Z",
+  "updatedAt": "2026-12-14T14:48:58.701Z",
   "products": [
     {
       "id": 1,
@@ -1577,8 +1577,10 @@
       "id": 176,
       "name": "آبنبات ترش پیکولو لهستان",
       "cat": "پاستیل و آبنبات",
+      "brand": "",
       "desc": "",
-      "image": "",
+      "image": "uploads/product-176-1797259735412.jpg",
+      "imgv": 1797259738701,
       "featured": false
     },
     {
