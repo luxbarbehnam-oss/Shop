@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T10:46:32.320Z",
+  "updatedAt": "2026-12-14T10:47:46.007Z",
   "products": [
     {
       "id": 1,
@@ -530,8 +530,9 @@
       "id": 64,
       "name": "شکلات تلخ تخته‌ای لیندت سوئیس ۷۰ درصد ۱۰۰ گرم",
       "cat": "شکلات",
+      "brand": "Lindt",
       "desc": "",
-      "image": "",
+      "image": "uploads/product-64.jfif",
       "featured": false
     },
     {
