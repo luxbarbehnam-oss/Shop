@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T10:12:16.359Z",
+  "updatedAt": "2026-12-14T10:14:26.882Z",
   "products": [
     {
       "id": 1,
@@ -386,8 +386,9 @@
       "id": 48,
       "name": "شکلات تخته‌ای نستله ۷۰ گرم",
       "cat": "شکلات",
+      "brand": "",
       "desc": "",
-      "image": "",
+      "image": "uploads/product-48.png",
       "featured": false
     },
     {
