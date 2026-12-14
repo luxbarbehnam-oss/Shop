@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T11:01:09.250Z",
+  "updatedAt": "2026-12-14T11:02:46.477Z",
   "products": [
     {
       "id": 1,
@@ -619,8 +619,9 @@
       "id": 74,
       "name": "شکلات کیت‌کت چانکی با طعم فندقی",
       "cat": "شکلات",
+      "brand": "KitKat",
       "desc": "",
-      "image": "",
+      "image": "uploads/product-74.png",
       "featured": false
     },
     {
