@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T10:42:33.087Z",
+  "updatedAt": "2026-12-14T10:43:43.555Z",
   "products": [
     {
       "id": 1,
@@ -406,7 +406,7 @@
       "id": 50,
       "name": "شکلات تخته‌ای کیت‌کت با طعم کوکی ۹۹ گرم بلغارستان",
       "cat": "شکلات",
-      "brand": "",
+      "brand": "KitKat",
       "desc": "",
       "image": "uploads/product-50.png",
       "featured": false
