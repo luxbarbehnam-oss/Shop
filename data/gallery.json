@@ -1,7 +1,7 @@
 {
   "version": 1,
   "catVersion": 2,
-  "updatedAt": "2026-12-14T13:48:10.124Z",
+  "updatedAt": "2026-12-14T13:48:54.433Z",
   "products": [
     {
       "id": 1,
@@ -841,8 +841,10 @@
       "id": 92,
       "name": "چای کرک هل ۵۰۰ گرمی، ۲۵ ساشه",
       "cat": "چای، قهوه و نوشیدنی گرم",
+      "brand": "",
       "desc": "",
-      "image": "",
+      "image": "uploads/product-92-1797256131771.jpg",
+      "imgv": 1797256134433,
       "featured": false
     },
     {
