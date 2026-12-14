@@ -1,7 +1,7 @@
 {
   "version": 1,
   "catVersion": 2,
-  "updatedAt": "2026-12-14T13:53:37.393Z",
+  "updatedAt": "2026-12-14T13:54:40.754Z",
   "products": [
     {
       "id": 1,
@@ -1421,8 +1421,10 @@
       "id": 163,
       "name": "انجیر خشک ارمنستان",
       "cat": "میوه خشک و فریزدرایر",
+      "brand": "",
       "desc": "",
-      "image": "",
+      "image": "uploads/product-163-1797256477934.jpg",
+      "imgv": 1797256480754,
       "featured": false
     },
     {
