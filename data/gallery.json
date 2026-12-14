@@ -1,7 +1,7 @@
 {
   "version": 1,
   "catVersion": 2,
-  "updatedAt": "2026-12-14T14:01:09.599Z",
+  "updatedAt": "2026-12-14T14:04:04.939Z",
   "products": [
     {
       "id": 1,
@@ -1371,8 +1371,10 @@
       "id": 157,
       "name": "فریزدرایر انبه",
       "cat": "میوه خشک و فریزدرایر",
+      "brand": "",
       "desc": "",
-      "image": "",
+      "image": "uploads/product-157-1797257042171.jpg",
+      "imgv": 1797257044939,
       "featured": false
     },
     {
