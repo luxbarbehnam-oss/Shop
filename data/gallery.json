@@ -1,7 +1,7 @@
 {
   "version": 1,
   "catVersion": 2,
-  "updatedAt": "2026-12-14T13:50:48.099Z",
+  "updatedAt": "2026-12-14T13:52:20.003Z",
   "products": [
     {
       "id": 1,
@@ -1427,8 +1427,10 @@
       "id": 164,
       "name": "گلابی خشک ارمنستان",
       "cat": "میوه خشک و فریزدرایر",
+      "brand": "",
       "desc": "",
-      "image": "",
+      "image": "uploads/product-164-1797256337294.jpg",
+      "imgv": 1797256340003,
       "featured": false
     },
     {
