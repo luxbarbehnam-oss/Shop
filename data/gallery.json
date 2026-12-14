@@ -1,7 +1,7 @@
 {
   "version": 1,
   "catVersion": 2,
-  "updatedAt": "2026-12-14T14:08:23.072Z",
+  "updatedAt": "2026-12-14T14:09:35.047Z",
   "products": [
     {
       "id": 1,
@@ -1347,8 +1347,10 @@
       "id": 154,
       "name": "بستنی خشک",
       "cat": "میوه خشک و فریزدرایر",
+      "brand": "",
       "desc": "",
-      "image": "",
+      "image": "uploads/product-154-1797257370337.jpg",
+      "imgv": 1797257375047,
       "featured": false
     },
     {
