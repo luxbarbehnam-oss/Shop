@@ -1,7 +1,7 @@
 {
   "version": 1,
   "catVersion": 2,
-  "updatedAt": "2026-12-14T15:00:03.911Z",
+  "updatedAt": "2026-12-14T15:00:43.012Z",
   "products": [
     {
       "id": 1,
@@ -1587,8 +1587,10 @@
       "id": 177,
       "name": "تافی تایلندی",
       "cat": "پاستیل و آبنبات",
+      "brand": "",
       "desc": "",
-      "image": "",
+      "image": "uploads/product-177-1797260440198.jpg",
+      "imgv": 1797260443012,
       "featured": false
     },
     {
