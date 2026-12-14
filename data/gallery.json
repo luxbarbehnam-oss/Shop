@@ -1,7 +1,7 @@
 {
   "version": 1,
   "catVersion": 2,
-  "updatedAt": "2026-12-14T13:35:49.720Z",
+  "updatedAt": "2026-12-14T13:36:08.684Z",
   "products": [
     {
       "id": 1,
@@ -773,8 +773,8 @@
       "cat": "چای، قهوه و نوشیدنی گرم",
       "brand": "Abu Rami",
       "desc": "",
-      "image": "uploads/product-85-1797255346908.jpg",
-      "imgv": 1797255349720,
+      "image": "uploads/product-85-1797255366459.jpg",
+      "imgv": 1797255368684,
       "featured": false
     },
     {
