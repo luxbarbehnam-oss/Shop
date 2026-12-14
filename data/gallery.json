@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T10:10:38.678Z",
+  "updatedAt": "2026-12-14T10:12:16.359Z",
   "products": [
     {
       "id": 1,
@@ -361,8 +361,9 @@
       "id": 45,
       "name": "بیسکویت با طعم شکلات گولیون اسپانیا ۲۸۰ گرم",
       "cat": "شکلات",
+      "brand": "",
       "desc": "",
-      "image": "",
+      "image": "uploads/product-45.jfif",
       "featured": false
     },
     {
