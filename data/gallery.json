@@ -1,7 +1,7 @@
 {
   "version": 1,
   "catVersion": 2,
-  "updatedAt": "2026-12-14T14:13:24.264Z",
+  "updatedAt": "2026-12-14T14:14:06.126Z",
   "products": [
     {
       "id": 1,
@@ -885,8 +885,10 @@
       "id": 97,
       "name": "لوکوم گل و گردو",
       "cat": "لوکوم و شیرینی سنتی",
+      "brand": "",
       "desc": "",
-      "image": "",
+      "image": "uploads/product-97-1797257643492.jpg",
+      "imgv": 1797257646126,
       "featured": false
     },
     {
