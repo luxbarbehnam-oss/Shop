@@ -1,7 +1,7 @@
 {
   "version": 1,
   "catVersion": 2,
-  "updatedAt": "2026-12-14T13:42:04.710Z",
+  "updatedAt": "2026-12-14T13:43:05.050Z",
   "products": [
     {
       "id": 1,
@@ -793,8 +793,8 @@
       "cat": "چای، قهوه و نوشیدنی گرم",
       "brand": "",
       "desc": "",
-      "image": "uploads/product-87-1797255698579.jpg",
-      "imgv": 1797255701016,
+      "image": "uploads/product-87-1797255782120.jpg",
+      "imgv": 1797255785050,
       "featured": false
     },
     {
