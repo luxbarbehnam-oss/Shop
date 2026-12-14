@@ -1,7 +1,7 @@
 {
   "version": 1,
   "catVersion": 2,
-  "updatedAt": "2026-12-14T14:14:06.126Z",
+  "updatedAt": "2026-12-14T14:15:56.868Z",
   "products": [
     {
       "id": 1,
@@ -895,8 +895,10 @@
       "id": 98,
       "name": "لوکوم کوش لوکوم حبه‌ای میوه‌ای",
       "cat": "لوکوم و شیرینی سنتی",
+      "brand": "",
       "desc": "",
-      "image": "",
+      "image": "uploads/product-98-1797257754221.jpg",
+      "imgv": 1797257756868,
       "featured": false
     },
     {
