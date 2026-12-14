@@ -1,7 +1,7 @@
 {
   "version": 1,
   "catVersion": 2,
-  "updatedAt": "2026-12-14T12:27:57.895Z",
+  "updatedAt": "2026-12-14T12:28:16.244Z",
   "products": [
     {
       "id": 1,
@@ -598,7 +598,8 @@
       "cat": "شکلات",
       "brand": "Twix",
       "desc": "",
-      "image": "uploads/product-69.jfif",
+      "image": "uploads/product-69-1797251293889.jpg",
+      "imgv": 1797251296244,
       "featured": false
     },
     {
