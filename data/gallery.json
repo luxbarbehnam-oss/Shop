@@ -1,7 +1,7 @@
 {
   "version": 1,
   "catVersion": 2,
-  "updatedAt": "2026-12-14T12:42:52.949Z",
+  "updatedAt": "2026-12-14T12:43:19.236Z",
   "products": [
     {
       "id": 1,
@@ -676,10 +676,10 @@
       "id": 77,
       "name": "شکلات کیت‌کت چانکی با طعم شکلات کاراملی",
       "cat": "شکلات",
-      "brand": "",
+      "brand": "KitKat",
       "desc": "",
-      "image": "uploads/product-77-1797252170562.jpg",
-      "imgv": 1797252172949,
+      "image": "uploads/product-77-1797252197148.jpg",
+      "imgv": 1797252199236,
       "featured": false
     },
     {
