@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T10:54:14.926Z",
+  "updatedAt": "2026-12-14T10:56:29.341Z",
   "products": [
     {
       "id": 1,
@@ -583,8 +583,9 @@
       "id": 70,
       "name": "شکلات لاویوا ۳۵ گرم",
       "cat": "شکلات",
+      "brand": "Ülker",
       "desc": "",
-      "image": "",
+      "image": "uploads/product-70.png",
       "featured": false
     },
     {
