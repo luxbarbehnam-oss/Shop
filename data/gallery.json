@@ -1,7 +1,7 @@
 {
   "version": 1,
   "catVersion": 2,
-  "updatedAt": "2026-12-14T13:55:03.978Z",
+  "updatedAt": "2026-12-14T13:56:52.128Z",
   "products": [
     {
       "id": 1,
@@ -1395,8 +1395,10 @@
       "id": 160,
       "name": "حبه میوه‌های استوایی",
       "cat": "میوه خشک و فریزدرایر",
+      "brand": "",
       "desc": "",
-      "image": "",
+      "image": "uploads/product-160-1797256609219.jpg",
+      "imgv": 1797256612128,
       "featured": false
     },
     {
