@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T10:16:19.646Z",
+  "updatedAt": "2026-12-14T10:17:52.625Z",
   "products": [
     {
       "id": 1,
@@ -191,8 +191,9 @@
       "id": 24,
       "name": "کوکی شکلاتی روشن اوکراین ۱۴۰ گرم",
       "cat": "شکلات",
+      "brand": "",
       "desc": "",
-      "image": "",
+      "image": "uploads/product-24.jpg",
       "featured": false
     },
     {
