@@ -1,7 +1,7 @@
 {
   "version": 1,
   "catVersion": 2,
-  "updatedAt": "2026-12-14T14:32:32.261Z",
+  "updatedAt": "2026-12-14T14:32:50.567Z",
   "products": [
     {
       "id": 1,
@@ -283,8 +283,10 @@
       "id": 33,
       "name": "پاستیل خرسی BEBETO ۸۰ گرم",
       "cat": "پاستیل و آبنبات",
+      "brand": "",
       "desc": "",
-      "image": "",
+      "image": "uploads/product-33-1797258768242.jpg",
+      "imgv": 1797258770567,
       "featured": false
     },
     {
