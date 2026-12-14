@@ -1,7 +1,7 @@
 {
   "version": 1,
   "catVersion": 2,
-  "updatedAt": "2026-12-14T12:16:32.776Z",
+  "updatedAt": "2026-12-14T12:17:32.228Z",
   "products": [
     {
       "id": 1,
@@ -538,8 +538,10 @@
       "id": 63,
       "name": "شکلات تابلرون سوئیس با طعم شیر و عسل و کشمش ۱۰۰ گرم",
       "cat": "شکلات",
+      "brand": "",
       "desc": "",
-      "image": "",
+      "image": "uploads/product-63-1797250649775.jpg",
+      "imgv": 1797250652228,
       "featured": false
     },
     {
