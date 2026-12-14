@@ -1,7 +1,7 @@
 {
   "version": 1,
   "catVersion": 2,
-  "updatedAt": "2026-12-14T14:54:25.225Z",
+  "updatedAt": "2026-12-14T14:56:36.969Z",
   "products": [
     {
       "id": 1,
@@ -1653,8 +1653,10 @@
       "id": 185,
       "name": "آبنبات نعنایی بلژیکی",
       "cat": "پاستیل و آبنبات",
+      "brand": "",
       "desc": "",
-      "image": "",
+      "image": "uploads/product-185-1797260194404.jpg",
+      "imgv": 1797260196969,
       "featured": false
     },
     {
