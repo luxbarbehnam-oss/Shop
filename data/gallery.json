@@ -1,7 +1,7 @@
 {
   "version": 1,
   "catVersion": 2,
-  "updatedAt": "2026-12-14T11:57:47.734Z",
+  "updatedAt": "2026-12-14T11:58:06.508Z",
   "products": [
     {
       "id": 1,
@@ -461,7 +461,7 @@
       "brand": "Ritter Sport",
       "desc": "",
       "image": "uploads/product-55.jpg",
-      "imgv": 1797249467734,
+      "imgv": 1797249486508,
       "featured": false
     },
     {
