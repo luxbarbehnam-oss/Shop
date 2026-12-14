@@ -1,7 +1,7 @@
 {
   "version": 1,
   "catVersion": 2,
-  "updatedAt": "2026-12-14T13:52:20.003Z",
+  "updatedAt": "2026-12-14T13:53:37.393Z",
   "products": [
     {
       "id": 1,
@@ -1411,8 +1411,10 @@
       "id": 162,
       "name": "خرمالو خشک ارمنستان",
       "cat": "میوه خشک و فریزدرایر",
+      "brand": "",
       "desc": "",
-      "image": "",
+      "image": "uploads/product-162-1797256412923.jpg",
+      "imgv": 1797256417393,
       "featured": false
     },
     {
