@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T10:56:35.750Z",
+  "updatedAt": "2026-12-14T10:57:21.523Z",
   "products": [
     {
       "id": 1,
@@ -592,8 +592,9 @@
       "id": 71,
       "name": "شکلات مترو ۵۰.۴ گرم",
       "cat": "شکلات",
+      "brand": "Ülker",
       "desc": "",
-      "image": "",
+      "image": "uploads/product-71.jpg",
       "featured": false
     },
     {
