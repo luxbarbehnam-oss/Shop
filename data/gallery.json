@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T10:49:07.625Z",
+  "updatedAt": "2026-12-14T10:52:52.609Z",
   "products": [
     {
       "id": 1,
@@ -565,8 +565,9 @@
       "id": 68,
       "name": "شکلات اسنیکرز ۱۰۰ گرم",
       "cat": "شکلات",
+      "brand": "SNICKERS",
       "desc": "",
-      "image": "",
+      "image": "uploads/product-68.png",
       "featured": false
     },
     {
