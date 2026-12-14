@@ -1,7 +1,7 @@
 {
   "version": 1,
   "catVersion": 2,
-  "updatedAt": "2026-12-14T13:57:32.007Z",
+  "updatedAt": "2026-12-14T13:59:36.451Z",
   "products": [
     {
       "id": 1,
@@ -1379,8 +1379,10 @@
       "id": 158,
       "name": "حبه نارگیل",
       "cat": "میوه خشک و فریزدرایر",
+      "brand": "",
       "desc": "",
-      "image": "",
+      "image": "uploads/product-158-1797256773783.jpg",
+      "imgv": 1797256776451,
       "featured": false
     },
     {
