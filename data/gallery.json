@@ -1,7 +1,7 @@
 {
   "version": 1,
   "catVersion": 2,
-  "updatedAt": "2026-12-14T12:30:02.441Z",
+  "updatedAt": "2026-12-14T12:30:49.749Z",
   "products": [
     {
       "id": 1,
@@ -628,7 +628,8 @@
       "cat": "شکلات",
       "brand": "Ülker",
       "desc": "",
-      "image": "uploads/product-72.png",
+      "image": "uploads/product-72-1797251447268.jpg",
+      "imgv": 1797251449749,
       "featured": false
     },
     {
