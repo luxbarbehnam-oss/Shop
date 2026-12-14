@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T10:19:20.961Z",
+  "updatedAt": "2026-12-14T10:21:55.459Z",
   "products": [
     {
       "id": 1,
@@ -414,8 +414,9 @@
       "id": 51,
       "name": "شکلات تخته‌ای کیت‌کت با طعم فندقی ۹۹ گرم بلغارستان",
       "cat": "شکلات",
+      "brand": "",
       "desc": "",
-      "image": "",
+      "image": "uploads/product-51.jpg",
       "featured": false
     },
     {
