@@ -1,7 +1,7 @@
 {
   "version": 1,
   "catVersion": 2,
-  "updatedAt": "2026-12-14T13:11:18.689Z",
+  "updatedAt": "2026-12-14T13:11:43.990Z",
   "products": [
     {
       "id": 1,
@@ -77,8 +77,10 @@
       "id": 8,
       "name": "عسل کنار ۴۵۰ گرم",
       "cat": "عسل",
+      "brand": "Khatoon",
       "desc": "",
-      "image": "",
+      "image": "uploads/product-8-1797253901988.jpg",
+      "imgv": 1797253903990,
       "featured": true
     },
     {
