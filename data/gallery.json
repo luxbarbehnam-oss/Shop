@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T10:34:11.806Z",
+  "updatedAt": "2026-12-14T10:35:25.752Z",
   "products": [
     {
       "id": 1,
@@ -460,8 +460,9 @@
       "id": 56,
       "name": "شکلات ریتر اسپورت آلمان با طعم شیری و مغز بادام‌زمینی ۱۰۰ گرم",
       "cat": "شکلات",
+      "brand": "",
       "desc": "",
-      "image": "",
+      "image": "uploads/product-56.jfif",
       "featured": false
     },
     {
