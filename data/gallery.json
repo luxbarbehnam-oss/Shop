@@ -1,7 +1,7 @@
 {
   "version": 1,
   "catVersion": 2,
-  "updatedAt": "2026-12-14T12:52:41.530Z",
+  "updatedAt": "2026-12-14T12:53:48.753Z",
   "products": [
     {
       "id": 1,
@@ -716,8 +716,10 @@
       "id": 81,
       "name": "شکلات آلبنی ۵۲ گرم",
       "cat": "شکلات",
+      "brand": "Albeni",
       "desc": "",
-      "image": "",
+      "image": "uploads/product-81-1797252824435.jpg",
+      "imgv": 1797252828753,
       "featured": false
     },
     {
