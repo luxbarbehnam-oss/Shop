@@ -1,7 +1,7 @@
 {
   "version": 1,
   "catVersion": 2,
-  "updatedAt": "2026-12-14T12:53:48.753Z",
+  "updatedAt": "2026-12-14T12:54:00.405Z",
   "products": [
     {
       "id": 1,
@@ -718,8 +718,8 @@
       "cat": "شکلات",
       "brand": "Albeni",
       "desc": "",
-      "image": "uploads/product-81-1797252824435.jpg",
-      "imgv": 1797252828753,
+      "image": "uploads/product-81-1797252838149.jpg",
+      "imgv": 1797252840405,
       "featured": false
     },
     {
