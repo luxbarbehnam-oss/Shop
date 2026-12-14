@@ -1,7 +1,7 @@
 {
   "version": 1,
   "catVersion": 2,
-  "updatedAt": "2026-12-14T13:34:43.272Z",
+  "updatedAt": "2026-12-14T13:35:49.720Z",
   "products": [
     {
       "id": 1,
@@ -771,8 +771,10 @@
       "id": 85,
       "name": "چای ابورامی معطر ۴۵۰ گرم",
       "cat": "چای، قهوه و نوشیدنی گرم",
+      "brand": "Abu Rami",
       "desc": "",
-      "image": "",
+      "image": "uploads/product-85-1797255346908.jpg",
+      "imgv": 1797255349720,
       "featured": false
     },
     {
