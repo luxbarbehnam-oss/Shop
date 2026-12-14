@@ -1,7 +1,7 @@
 {
   "version": 1,
   "catVersion": 2,
-  "updatedAt": "2026-12-14T12:27:20.362Z",
+  "updatedAt": "2026-12-14T12:27:57.895Z",
   "products": [
     {
       "id": 1,
@@ -588,7 +588,8 @@
       "cat": "شکلات",
       "brand": "SNICKERS",
       "desc": "",
-      "image": "uploads/product-68.png",
+      "image": "uploads/product-68-1797251274958.jpg",
+      "imgv": 1797251277895,
       "featured": false
     },
     {
