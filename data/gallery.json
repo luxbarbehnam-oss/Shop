@@ -1,7 +1,7 @@
 {
   "version": 1,
   "catVersion": 2,
-  "updatedAt": "2026-12-14T12:34:15.369Z",
+  "updatedAt": "2026-12-14T12:36:16.024Z",
   "products": [
     {
       "id": 1,
@@ -656,7 +656,7 @@
       "id": 75,
       "name": "شکلات کیت‌کت چانکی با طعم شکلاتی",
       "cat": "شکلات",
-      "brand": "",
+      "brand": "KitKat",
       "desc": "",
       "image": "uploads/product-75-1797251653012.jpg",
       "imgv": 1797251655369,
