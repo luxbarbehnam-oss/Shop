@@ -1,7 +1,7 @@
 {
   "version": 1,
   "catVersion": 2,
-  "updatedAt": "2026-12-14T13:22:39.924Z",
+  "updatedAt": "2026-12-14T13:25:14.533Z",
   "products": [
     {
       "id": 1,
@@ -936,8 +936,10 @@
       "id": 106,
       "name": "عسل چندگیاه استرالیا",
       "cat": "عسل",
+      "brand": "Valencia Garden",
       "desc": "",
-      "image": "",
+      "image": "uploads/product-106-1797254711663.jpg",
+      "imgv": 1797254714533,
       "featured": false
     },
     {
