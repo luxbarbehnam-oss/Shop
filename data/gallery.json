@@ -1,7 +1,7 @@
 {
   "version": 1,
   "catVersion": 2,
-  "updatedAt": "2026-12-14T14:48:58.701Z",
+  "updatedAt": "2026-12-14T14:54:25.225Z",
   "products": [
     {
       "id": 1,
@@ -1627,8 +1627,10 @@
       "id": 182,
       "name": "آبنبات اسپرسو",
       "cat": "پاستیل و آبنبات",
+      "brand": "",
       "desc": "",
-      "image": "",
+      "image": "uploads/product-182-1797260061662.jpg",
+      "imgv": 1797260065225,
       "featured": false
     },
     {
