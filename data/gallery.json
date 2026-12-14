@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T10:52:52.609Z",
+  "updatedAt": "2026-12-14T10:54:14.926Z",
   "products": [
     {
       "id": 1,
@@ -574,8 +574,9 @@
       "id": 69,
       "name": "شکلات توئیکس ۵۵ گرم",
       "cat": "شکلات",
+      "brand": "Twix",
       "desc": "",
-      "image": "",
+      "image": "uploads/product-69.jfif",
       "featured": false
     },
     {
