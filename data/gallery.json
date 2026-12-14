@@ -1,7 +1,7 @@
 {
   "version": 1,
   "catVersion": 2,
-  "updatedAt": "2026-12-14T13:56:52.128Z",
+  "updatedAt": "2026-12-14T13:57:32.007Z",
   "products": [
     {
       "id": 1,
@@ -1387,8 +1387,10 @@
       "id": 159,
       "name": "حبه انبه",
       "cat": "میوه خشک و فریزدرایر",
+      "brand": "",
       "desc": "",
-      "image": "",
+      "image": "uploads/product-159-1797256649029.jpg",
+      "imgv": 1797256652007,
       "featured": false
     },
     {
