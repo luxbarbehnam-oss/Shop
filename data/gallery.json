@@ -1,7 +1,7 @@
 {
   "version": 1,
   "catVersion": 2,
-  "updatedAt": "2026-12-14T13:48:54.433Z",
+  "updatedAt": "2026-12-14T13:50:48.099Z",
   "products": [
     {
       "id": 1,
@@ -1507,8 +1507,10 @@
       "id": 174,
       "name": "قرص قهوه کافی کندی",
       "cat": "چای، قهوه و نوشیدنی گرم",
+      "brand": "",
       "desc": "",
-      "image": "",
+      "image": "uploads/product-174-1797256243892.jpg",
+      "imgv": 1797256248099,
       "featured": false
     },
     {
