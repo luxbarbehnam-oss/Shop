@@ -1,7 +1,7 @@
 {
   "version": 1,
   "catVersion": 2,
-  "updatedAt": "2026-12-14T12:33:29.608Z",
+  "updatedAt": "2026-12-14T12:34:15.369Z",
   "products": [
     {
       "id": 1,
@@ -658,8 +658,8 @@
       "cat": "شکلات",
       "brand": "",
       "desc": "",
-      "image": "uploads/product-75-1797251607233.jpg",
-      "imgv": 1797251609608,
+      "image": "uploads/product-75-1797251653012.jpg",
+      "imgv": 1797251655369,
       "featured": false
     },
     {
