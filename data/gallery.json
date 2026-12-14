@@ -1,7 +1,7 @@
 {
   "version": 1,
   "catVersion": 2,
-  "updatedAt": "2026-12-14T13:33:07.157Z",
+  "updatedAt": "2026-12-14T13:34:43.272Z",
   "products": [
     {
       "id": 1,
@@ -761,8 +761,10 @@
       "id": 84,
       "name": "هات چاکلت کیت‌کت",
       "cat": "چای، قهوه و نوشیدنی گرم",
+      "brand": "KitKat",
       "desc": "",
-      "image": "",
+      "image": "uploads/product-84-1797255280358.jpg",
+      "imgv": 1797255283272,
       "featured": false
     },
     {
