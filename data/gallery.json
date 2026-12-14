@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T10:04:29.132Z",
+  "updatedAt": "2026-12-14T10:07:14.897Z",
   "products": [
     {
       "id": 1,
@@ -239,8 +239,9 @@
       "id": 30,
       "name": "ویفر هش‌بش ترکیه طعم کاکائو ۱۴۲ گرم",
       "cat": "شکلات",
+      "brand": "",
       "desc": "",
-      "image": "",
+      "image": "uploads/product-30.jpg",
       "featured": false
     },
     {
