@@ -1,7 +1,7 @@
 {
   "version": 1,
   "catVersion": 2,
-  "updatedAt": "2026-12-14T14:45:25.903Z",
+  "updatedAt": "2026-12-14T14:48:16.129Z",
   "products": [
     {
       "id": 1,
@@ -1567,8 +1567,10 @@
       "id": 175,
       "name": "آبنبات جنسینگ",
       "cat": "پاستیل و آبنبات",
+      "brand": "",
       "desc": "",
-      "image": "",
+      "image": "uploads/product-175-1797259693243.jpg",
+      "imgv": 1797259696129,
       "featured": false
     },
     {
