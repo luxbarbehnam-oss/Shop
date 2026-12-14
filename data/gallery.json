@@ -1,7 +1,7 @@
 {
   "version": 1,
   "catVersion": 2,
-  "updatedAt": "2026-12-14T12:13:08.709Z",
+  "updatedAt": "2026-12-14T12:13:32.199Z",
   "products": [
     {
       "id": 1,
@@ -500,7 +500,8 @@
       "cat": "شکلات",
       "brand": "Ritter Sport",
       "desc": "",
-      "image": "uploads/product-59.jfif",
+      "image": "uploads/product-59-1797250409795.jpg",
+      "imgv": 1797250412199,
       "featured": false
     },
     {
