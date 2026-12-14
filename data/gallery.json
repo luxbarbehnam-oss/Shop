@@ -1,7 +1,7 @@
 {
   "version": 1,
   "catVersion": 2,
-  "updatedAt": "2026-12-14T12:46:18.356Z",
+  "updatedAt": "2026-12-14T12:51:05.725Z",
   "products": [
     {
       "id": 1,
@@ -696,8 +696,10 @@
       "id": 79,
       "name": "شکلات تخته‌ای آلبنی با طعم شکلاتی ۸۶ گرم",
       "cat": "شکلات",
+      "brand": "",
       "desc": "",
-      "image": "",
+      "image": "uploads/product-79-1797252663291.jpg",
+      "imgv": 1797252665725,
       "featured": false
     },
     {
