@@ -1,7 +1,7 @@
 {
   "version": 1,
   "catVersion": 2,
-  "updatedAt": "2026-12-14T12:57:06.020Z",
+  "updatedAt": "2026-12-14T12:57:18.451Z",
   "products": [
     {
       "id": 1,
@@ -1098,8 +1098,8 @@
       "cat": "شکلات",
       "brand": "MERC",
       "desc": "",
-      "image": "uploads/product-128-1797253023449.jpg",
-      "imgv": 1797253026020,
+      "image": "uploads/product-128-1797253036309.jpg",
+      "imgv": 1797253038451,
       "featured": false
     },
     {
