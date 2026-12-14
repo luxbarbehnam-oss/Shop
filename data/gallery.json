@@ -1,7 +1,7 @@
 {
   "version": 1,
   "catVersion": 2,
-  "updatedAt": "2026-12-14T13:11:49.082Z",
+  "updatedAt": "2026-12-14T13:14:54.603Z",
   "products": [
     {
       "id": 1,
@@ -918,8 +918,10 @@
       "id": 104,
       "name": "عسل سیاه جنگل استرالیا",
       "cat": "عسل",
+      "brand": "American Farm",
       "desc": "",
-      "image": "",
+      "image": "uploads/product-104-1797254092016.jpg",
+      "imgv": 1797254094603,
       "featured": false
     },
     {
