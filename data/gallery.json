@@ -1,7 +1,7 @@
 {
   "version": 1,
   "catVersion": 2,
-  "updatedAt": "2026-12-14T12:56:10.015Z",
+  "updatedAt": "2026-12-14T12:57:06.020Z",
   "products": [
     {
       "id": 1,
@@ -1096,8 +1096,10 @@
       "id": 128,
       "name": "شکلات MERC آلمان ۲۰۰ گرم",
       "cat": "شکلات",
+      "brand": "MERC",
       "desc": "",
-      "image": "",
+      "image": "uploads/product-128-1797253023449.jpg",
+      "imgv": 1797253026020,
       "featured": false
     },
     {
