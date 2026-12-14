@@ -1,14 +1,16 @@
 {
   "version": 1,
   "catVersion": 2,
-  "updatedAt": "2026-12-14T12:57:18.451Z",
+  "updatedAt": "2026-12-14T13:02:51.782Z",
   "products": [
     {
       "id": 1,
       "name": "عسل چهل گیاه کوهستان ۸۵۰ گرم",
       "cat": "عسل",
+      "brand": "Khatoon",
       "desc": "",
-      "image": "",
+      "image": "uploads/product-1-1797253368998.jpg",
+      "imgv": 1797253371782,
       "featured": true
     },
     {
