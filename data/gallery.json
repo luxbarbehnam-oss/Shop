@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T10:57:21.523Z",
+  "updatedAt": "2026-12-14T11:00:15.626Z",
   "products": [
     {
       "id": 1,
@@ -601,8 +601,9 @@
       "id": 72,
       "name": "شکلات هوبی ۲۵ گرم",
       "cat": "شکلات",
+      "brand": "Ülker",
       "desc": "",
-      "image": "",
+      "image": "uploads/product-72.png",
       "featured": false
     },
     {
