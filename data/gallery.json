@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T10:38:40.676Z",
+  "updatedAt": "2026-12-14T10:39:35.405Z",
   "products": [
     {
       "id": 1,
@@ -478,8 +478,9 @@
       "id": 58,
       "name": "شکلات ریتر اسپورت آلمان با طعم شیری و مغز کشمش و فندق ۱۰۰ گرم",
       "cat": "شکلات",
+      "brand": "",
       "desc": "",
-      "image": "",
+      "image": "uploads/product-58.jfif",
       "featured": false
     },
     {
