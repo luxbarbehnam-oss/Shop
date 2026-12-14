@@ -1,7 +1,7 @@
 {
   "version": 1,
   "catVersion": 2,
-  "updatedAt": "2026-12-14T13:09:13.598Z",
+  "updatedAt": "2026-12-14T13:10:52.690Z",
   "products": [
     {
       "id": 1,
@@ -67,8 +67,10 @@
       "id": 7,
       "name": "عسل کنار ۸۵۰ گرم",
       "cat": "عسل",
+      "brand": "kh",
       "desc": "",
-      "image": "",
+      "image": "uploads/product-7-1797253850118.jpg",
+      "imgv": 1797253852690,
       "featured": true
     },
     {
